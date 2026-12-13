@@ -108,5 +108,5 @@ http://namevine.com
 http://namecheck.umeridrisi.com
 http://checkuser.org
 http://getpeoplesearch.com/username
-http://usersearch.org
+https://usersearch.com/
 http://yourbrand.ai
