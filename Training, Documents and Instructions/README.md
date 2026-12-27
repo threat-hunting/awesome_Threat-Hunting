@@ -3,6 +3,7 @@
 #### Documents , Trainings , Instructions
 
 ### 2020
+-[SOC Home Lab](https://github.com/szzxli/soc-home-lab) - Browser-based SOC home lab with CISA KEV hunt packs and detection demos, no install.
 - [DeepBlueCLI: Powershell Threat Hunting](https://isc.sans.edu/forums/diary/DeepBlueCLI+Powershell+Threat+Hunting/25730/)
 - [Sysmon Threat Analysis Guide](https://www.varonis.com/blog/sysmon-and-threat-detection-exploring-the-sysmon-log/)
 - [Ghost in the shell: Investigating web shell attack](https://www.microsoft.com/security/blog/2020/02/04/ghost-in-the-shell-investigating-web-shell-attacks/) 
